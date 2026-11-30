@@ -66,12 +66,38 @@ written so that each rule can be read and tested on its own.
 
 ---
 
-## What I am working on next
+### Macao GGR and visitor arrivals: a regime-aware forecast evaluation (Team 02)
 
-Adding an order-level evidence graph, so that rules can reason about conditions that span
-several events of the same order - the part of the specification my current row-local rules
-handle least well.
+**Research question.** Does the link between visitor arrivals and gaming revenue stay the
+same across the pre-COVID, pandemic and reopening regimes?
+
+I extended a monthly Macao panel to 84 months (2019-01 to 2025-12), merging and cleaning
+three official DICJ / MGTO / DSEC series. The project runs EDA and regime-break tests,
+compares pooled baselines with a regime-aware model, selects the training window on 2024
+validation data only, and reports a 2025 holdout plus a conservative rolling backtest, with
+a local Dash demo on top.
+
+![Predicted vs actual GGR](images/fig_semester_pred_vs_actual.png)
+
+**What the chart shows.** The selected 24-month-window model tracks the reopening segment.
+The evaluation keeps weak results visible: negative pooled-test R², a narrow
+window-selection margin, and a non-significant edge over the last-value benchmark are
+reported rather than smoothed over.
+
+- **Repository:** [macao-ggr-visitors-forecast](https://github.com/Yudan-Huang/macao-ggr-visitors-forecast)
+- **Status:** completed, submitted for grading (December 2026)
+- **Reproducible:** the notebook reruns end to end; the cleaned panel, codebook and eight
+  figures are included in the project archive.
 
 ---
 
-*Built with GitHub Pages. Last updated: October 2026.*
+## What I am working on next
+
+Adding prediction intervals and more rolling folds to the forecast evaluation; bringing in
+supply-side variables; and strengthening the narrative between each chart and its
+conclusion. On the audit side, an order-level evidence graph, so that rules can reason
+about conditions that span several events of the same order.
+
+---
+
+*Built with GitHub Pages. Last updated: November 2026.*

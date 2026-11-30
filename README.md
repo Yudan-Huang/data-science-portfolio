@@ -20,7 +20,9 @@ Jekyll. `index.md` is the entry file: Jekyll renders it to `index.html` at the s
 To update the site, edit `index.md`, commit, and push to `main`. Pages rebuilds
 automatically within a minute or two.
 
-## Project shown
+## Projects shown
 
-[data-science-project](https://github.com/Yudan-Huang/data-science-project) -
-a rule-based data-quality audit of a 9.85-million-row e-commerce event log.
+- [data-science-project](https://github.com/Yudan-Huang/data-science-project) -
+  a rule-based data-quality audit of a 9.85-million-row e-commerce event log.
+- [macao-ggr-visitors-forecast](https://github.com/Yudan-Huang/macao-ggr-visitors-forecast) -
+  a regime-aware forecast evaluation of Macao GGR and visitor arrivals, 84-month panel.
