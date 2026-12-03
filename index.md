@@ -85,6 +85,7 @@ window-selection margin, and a non-significant edge over the last-value benchmar
 reported rather than smoothed over.
 
 - **Repository:** [macao-ggr-visitors-forecast](https://github.com/Yudan-Huang/macao-ggr-visitors-forecast)
+- **Demo walkthrough (≈3.5 min):** [demo_walkthrough.mp4](images/demo_walkthrough.mp4)
 - **Status:** completed, submitted for grading (December 2026)
 - **Reproducible:** the notebook reruns end to end; the cleaned panel, codebook and eight
   figures are included in the project archive.
