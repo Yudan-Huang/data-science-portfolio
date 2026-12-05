@@ -41,7 +41,9 @@ break it.
 
 ![Events flagged by rule](images/fig1_flags_by_rule.png)
 
-**What the chart shows.** Roughly three quarters of all flags are *formatting* problems -
+**What the chart shows.** The x-axis lists the nine audit rules and the y-axis counts the
+events each rule flagged in the 1% sample (96,743 events). Roughly three quarters of all
+flags are *formatting* problems -
 identifiers that do not match the `EV` + 12 digits pattern, vocabulary variants such as
 `Paid` instead of `PAYMENT_SUCCESS`, and event labels outside the eight allowed types.
 Arithmetic inconsistency is the rarest category. The log does not mainly mis-state money;
@@ -115,7 +117,9 @@ model using the current and previous month - on a time-ordered 80/20 split.
 
 ![Seasonality of gaming revenue and visitor arrivals](images/fig_assignment01_seasonality.png)
 
-**Findings.** The dual-axis seasonality chart shows revenue and arrivals moving together in
+**Findings.** The chart plots calendar month on the x-axis, average monthly GGR on the left
+axis in million MOP, and average monthly visitor arrivals on the right axis in 10,000 persons.
+Revenue and arrivals move together in
 level but not month by month: both peak in August and October and both collapse in
 September, which is why the regressions fit the training data so well (training R² 0.94, 0.96
 and 0.95). That fit does not survive the holdout: test R² was -0.25, 0.03 and -0.12 for the
