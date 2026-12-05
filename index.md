@@ -102,6 +102,37 @@ estimated with confidence.
 
 ---
 
+### Assignment 01 - Macao GGR and inbound visitor arrivals: a preliminary regression study
+
+**Research question.** How far does monthly inbound visitor volume explain Macao gross
+gaming revenue, and does that relationship hold outside the sample used to fit the model?
+
+This was the preliminary study that the semester project above grew out of. I built one
+monthly panel from DICJ gaming revenue and MGTO/DSEC visitor arrivals (2022-2025), cleaned
+and merged it in pandas, ran four EDA charts, then trained three regression models - simple
+linear regression on total visitors, multiple regression by source market, and a lagged
+model using the current and previous month - on a time-ordered 80/20 split.
+
+![Seasonality of gaming revenue and visitor arrivals](images/fig_assignment01_seasonality.png)
+
+**Findings.** The dual-axis seasonality chart shows revenue and arrivals moving together in
+level but not month by month: both peak in August and October and both collapse in
+September, which is why the regressions fit the training data so well (training R² 0.94, 0.96
+and 0.95). That fit does not survive the holdout: test R² was -0.25, 0.03 and -0.12 for the
+three models, so the source-market model with the most parameters was the least bad, and
+none of them beat a naive baseline convincingly. The honest reading is that arrivals and
+revenue share a trend and a seasonal shape, not a stable month-to-month relationship.
+
+**Limitation.** The panel covers only 48 months (2022-2025), a period dominated by the
+pandemic closure and the reopening, so the holdout window sits inside a structural break
+rather than a normal year; the models also use no supply-side or policy variables, which is
+why the follow-up project moved to a regime-aware evaluation.
+
+- **Repository:** [CISC7204](https://github.com/Yudan-Huang/CISC7204) (proposal notebook, data and report)
+- **Status:** completed, submitted for grading (Assignment 01, October 2026)
+
+---
+
 ## What I am working on next
 
 Adding prediction intervals and more rolling folds to the forecast evaluation; bringing in
