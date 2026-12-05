@@ -54,10 +54,15 @@ every row carrying a hand-typed label - `ORDER CREATED`, `Delivery Complete`, `�
 defective by construction. The defect is not spread evenly: it concentrates wherever a
 human typed the vocabulary instead of a system emitting it.
 
-Across the full log, 13.49% of events were defective, and my course submission of this
-analysis reached a **precision of 96.01% and a recall of 93.34% (F1 94.66)** on the course
-evaluator. The public repository is a cleaned-up nine-rule version of the same pipeline,
-written so that each rule can be read and tested on its own.
+**Findings.** Across the full log, 13.49% of events were defective, and my course submission
+of this analysis reached a **precision of 96.01% and a recall of 93.34% (F1 94.66)** on the
+course evaluator. The public repository is a cleaned-up nine-rule version of the same
+pipeline, written so that each rule can be read and tested on its own.
+
+**Limitation.** The nine rules were written by reading the specification, not learned from
+labelled defects, so recall against defect types the specification does not describe is
+unknown; the published figures are also computed on a 1% row sample, and the full-scale
+numbers depend on the restricted course dataset, which is not redistributed here.
 
 - **Repository:** [data-science-project](https://github.com/Yudan-Huang/data-science-project)
 - **Status:** completed
@@ -79,10 +84,15 @@ a local Dash demo on top.
 
 ![Predicted vs actual GGR](images/fig_semester_pred_vs_actual.png)
 
-**What the chart shows.** The selected 24-month-window model tracks the reopening segment.
+**Findings.** The selected 24-month-window model tracks the reopening segment.
 The evaluation keeps weak results visible: negative pooled-test R², a narrow
 window-selection margin, and a non-significant edge over the last-value benchmark are
 reported rather than smoothed over.
+
+**Limitation.** The 2025 holdout is one 12-month window inside an unusual reopening
+period, so the reported accuracy is an in-period result rather than evidence that the model
+generalises to future regimes; with only 84 monthly observations, few regime breaks can be
+estimated with confidence.
 
 - **Repository:** [macao-ggr-visitors-forecast](https://github.com/Yudan-Huang/macao-ggr-visitors-forecast)
 - **Demo walkthrough (≈3.5 min):** [demo_walkthrough.mp4](images/demo_walkthrough.mp4)
