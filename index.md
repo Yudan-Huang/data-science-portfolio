@@ -10,7 +10,7 @@ data and turning it into something that can be checked: a rule, a test, a chart 
 supports a claim or does not. My current interest is **data quality** - the unglamorous
 work of deciding whether the numbers you are about to analyse can be trusted at all.
 
-- **Email:** hyd9378594@163.com
+- **Email:** mc65363@um.edu.mo
 - **GitHub:** [@Yudan-Huang](https://github.com/Yudan-Huang)
 
 ---
